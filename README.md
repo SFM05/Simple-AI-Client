@@ -1,5 +1,6 @@
 > [!WARNING]
 > **THIS PROJECT IS ARCHIVED**
+>
 > It is no longer maintained and will not receive updates. The code stays available for reference.
 
 # Simple AI Client
